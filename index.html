@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>쿠쿠러닝샷 - 러닝 인증샷 생성기</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="128x128" href="https://raw.githubusercontent.com/9hyojeong-byte/files/refs/heads/main/icons/icon_toto_run_margin.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="https://raw.githubusercontent.com/9hyojeong-byte/files/refs/heads/main/icons/icon_toto_run_margin.png">
+
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4f46e5">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="쿠쿠러닝샷">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/9hyojeong-byte/files/refs/heads/main/icons/icon_toto_run.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f3f4f6;
+            -webkit-tap-highlight-color: transparent;
+            min-height: 100vh;
+            /* iOS Safari address bar height fix */
+            min-height: -webkit-fill-available;
+        }
+        html {
+            height: -webkit-fill-available;
+        }
+        /* PWA Header offset for Notch/Status bar */
+        header {
+            padding-top: env(safe-area-inset-top, 0px);
+        }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+      }
+    }
+    </script>
+    <script type="module" src="index.tsx"></script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
